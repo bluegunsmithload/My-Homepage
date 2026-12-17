@@ -1,3 +1,3 @@
-# Academic Pages
+# My Homepage
 
-Placeholder to restore README on the temp branch so it can be removed.
+Personal academic homepage (based on the Academic Pages Jekyll template).
